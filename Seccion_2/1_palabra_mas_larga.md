@@ -19,5 +19,3 @@ function longestWord(text) {
 // longestWord('hola mundo!!') => 'mundo'
 // longestWord('uno dos trescientos') => 'trescientos'
 ```
-
-

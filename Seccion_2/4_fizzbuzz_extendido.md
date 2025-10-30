@@ -16,5 +16,3 @@ function fizzBuzzExtended(limit = 100) {
 
 // console.log(fizzBuzzExtended().join('\n'));
 ```
-
-

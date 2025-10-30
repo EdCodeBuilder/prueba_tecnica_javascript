@@ -20,5 +20,3 @@ function charFrequency(text, { lettersOnly = true } = {}) {
 // Ejemplo
 // charFrequency('Hola, hola!') => { h:2, o:2, l:2, a:2 }
 ```
-
-

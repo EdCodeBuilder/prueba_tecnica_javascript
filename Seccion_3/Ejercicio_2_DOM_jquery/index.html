@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicio DOM/jQuery</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="script.js"></script>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:24px}
+    label,input,button{font-size:16px}
+    #resultado{margin-top:16px;padding:12px;border:1px solid #ddd;min-height:32px}
+  </style>
+  </head>
+<body>
+  <h1>Interacción DOM con jQuery</h1>
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" placeholder="Escribe tu nombre" />
+  <button id="btnGuardar">Guardar</button>
+
+  <div id="resultado" aria-live="polite"></div>
+</body>
+</html>

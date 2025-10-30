@@ -77,5 +77,3 @@ LIMIT 10;
 - Índices por `punto_id`, `agente_id` y fechas para analítica eficiente.
 - Guardar `lat/lng` en `DECIMAL(9,6)` para precisión urbana (~0.11 m).
 - Para mapas/calor: materializar vistas agregadas diarias/semanales.
-
-

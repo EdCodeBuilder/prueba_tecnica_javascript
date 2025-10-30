@@ -21,5 +21,3 @@ function areParenthesesBalanced(text) {
 // areParenthesesBalanced('(()') => false
 // areParenthesesBalanced('())(') => false
 ```
-
-
